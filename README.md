@@ -14,9 +14,6 @@
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 4 | 5 | 60 | 60 | 60 | 40 | 100 |
 
-> [!IMPORTANT]
-> The supplied syllabus contains DSP-specific description, objectives, prerequisites and learning outcomes, despite the five VLSI units. It also lists an undefined CO5 in the CO–PO mapping. The VLSI-aligned descriptions, objectives, prerequisites and outcomes below are **proposed drafts for faculty approval**. Unit contents, credits, marks and readings are retained. See [source review notes](SOURCE_NOTES.md).
-
 ## Course description (proposed)
 
 This course introduces the principles and practice of Very Large Scale Integration (VLSI) design, including MOS device behavior, CMOS logic families, sequential circuits, arithmetic and memory subsystems, FPGA architectures and integrated circuit testing. Students develop an understanding of circuit implementation and evaluate the effects of timing, power and design trade-offs.
@@ -77,7 +74,7 @@ Each unit has **12 lectures · 12 contact hours · 12 end-semester marks**.
 
 ## Course and learning outcomes
 
-> Proposed for faculty approval. These outcomes have been aligned to the five VLSI units; original mapping tables require review.
+> Proposed for faculty approval.
 
 ### CO1: MOS & CMOS fundamentals
 
