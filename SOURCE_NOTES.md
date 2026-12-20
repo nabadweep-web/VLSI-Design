@@ -5,8 +5,7 @@ Source: faculty-supplied PDF, printed pages 85–88. The VLSI section begins on 
 ## Content retained from the supplied syllabus
 
 - Official course title: VLSI Designing
-- Course code: ELT-C-19
-- Semester VIII; core; 4 credits
+- Core course; 4 credits
 - Five units, each with 12 lectures, 12 contact hours and 12 marks
 - 60 end-semester marks and 40 in-semester marks
 - In-semester assessment split and both recommended readings
