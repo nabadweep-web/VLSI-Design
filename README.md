@@ -1,5 +1,10 @@
 # VLSI Design
 
+> [!NOTE]
+> **Course commencement: Wednesday, 20 January 2027**
+>
+> Dear students, the VLSI Design course (ELT-C-19), Semester VIII, will commence on 20 January 2027. Please review the syllabus and visit this repository regularly for lecture materials, assignments and further announcements.
+
 **Course title:** VLSI Designing  
 **Course code:** ELT-C-19 · **Semester:** VIII · **Nature:** Core
 
